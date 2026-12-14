@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Woolbully Wintergames 27 – designmuligheder</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@500;800&family=Alegreya:ital,wght@0,400;0,700;1,400&family=Alegreya+Sans+SC:wght@500;700&display=swap">
+<style>
+/* Design options for the cards, the programme and the prices. Not part of the published site. */
+:root {
+  --bg: #20150d; --panel: #2c1d12; --fg: #f1e3c4; --muted: #c9b78f;
+  --accent: #e3a23c; --wine: #8a2c1a; --parchment: #ecdcb6; --parchment-dark: #d9c391; --ink: #2a1b10;
+  --line: rgba(241, 227, 196, 0.22);
+  --magic: #e3a23c; --bloodbowl: #d2674a; --tabletop: #86b3a4; --shared: #c9b78f;
+  --display: 'Grenze Gotisch', serif; --body: 'Alegreya', serif; --ui: 'Alegreya Sans SC', sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 1.15rem/1.6 var(--body); }
+h1, h2, h3, h4, p, ul { margin: 0; }
+ul { padding: 0; list-style: none; }
+h1, h2, h3 { font-family: var(--display); font-weight: 500; line-height: 1.1; }
+
+.intro { padding: 40px 24px 8px; text-align: center; }
+.intro h1 { font-size: 2.6rem; }
+.intro p { color: var(--muted); }
+.option { padding: 56px clamp(16px, 5vw, 64px); border-top: 1px solid var(--line); }
+.option:nth-of-type(even) { background: var(--panel); }
+.option > * { max-width: 1180px; margin-left: auto; margin-right: auto; }
+.label { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px; margin-bottom: 32px;
+  font: 0.95rem/1.4 system-ui, sans-serif; color: #3a2f00; background: #fff3b0; padding: 8px 14px; border-radius: 4px; }
+.label b { font-size: 1.05rem; }
+.heading { font-size: 2.6rem; text-align: center; margin-bottom: 1em; }
+.heading::after { content: ''; display: block; width: 120px; height: 3px; margin: 14px auto 0; background: var(--accent); }
+.tag { display: inline-block; background: var(--wine); color: #fbeed2; font: 700 0.75rem/1.6 var(--ui);
+  letter-spacing: 0.16em; text-transform: uppercase; padding: 2px 10px; }
+
+/* ---------- Cards A: notice board, no icons, facts at the bottom ---------- */
+.cards-a { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+.cards-a article { display: flex; flex-direction: column; background: var(--parchment); color: var(--ink);
+  border-top: 6px solid var(--wine); padding: 22px 26px 0; box-shadow: 0 8px 0 rgba(0, 0, 0, 0.35); }
+.cards-a h3 { font-size: 1.9rem; margin: 10px 0 8px; }
+.cards-a p { flex: 1; }
+.cards-a .facts { margin: 18px -26px 0; padding: 12px 26px; background: var(--parchment-dark);
+  font: 700 0.95rem/1.5 var(--ui); letter-spacing: 0.04em; }
+
+/* ---------- Cards B: tavern menu, rows with a monogram seal ---------- */
+.cards-b li { display: grid; grid-template-columns: 76px 1fr minmax(180px, 260px); gap: 8px 28px; align-items: start;
+  padding: 26px 0; border-bottom: 1px solid var(--line); }
+.cards-b li:first-child { border-top: 1px solid var(--line); }
+.seal { width: 68px; height: 68px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--wine); color: #fbeed2; font: 800 2.3rem/1 var(--display);
+  box-shadow: inset 0 0 0 3px var(--wine), inset 0 0 0 4px rgba(251, 238, 210, 0.55); }
+.cards-b h3 { font-size: 1.9rem; margin-bottom: 4px; }
+.cards-b .when { font: 700 0.95rem/1.6 var(--ui); letter-spacing: 0.04em; color: var(--accent); }
+.cards-b .when span { display: block; }
+@media (max-width: 760px) {
+  .cards-b li { grid-template-columns: 60px 1fr; }
+  .cards-b .when { grid-column: 2; }
+  .seal { width: 52px; height: 52px; font-size: 1.8rem; }
+}
+
+/* ---------- Cards C: two large features, four small ---------- */
+.cards-c { display: grid; grid-template-columns: repeat(6, 1fr); gap: 22px; }
+.cards-c article { grid-column: span 2; background: var(--panel); border: 1px solid rgba(227, 162, 60, 0.45); border-radius: 12px; padding: 24px 26px; }
+.option:nth-of-type(even) .cards-c article { background: var(--bg); }
+.cards-c .feature { grid-column: span 3; padding: 30px 32px; }
+.cards-c h3 { font-size: 1.6rem; margin: 10px 0 8px; }
+.cards-c .feature h3 { font-size: 2.3rem; }
+.cards-c .events { margin-top: 16px; border-top: 1px solid var(--line); }
+.cards-c .events li { display: grid; grid-template-columns: 9.5em 1fr; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.cards-c .events b { font: 700 0.95rem/1.7 var(--ui); letter-spacing: 0.04em; color: var(--accent); }
+.cards-c .small p { font-size: 1.05rem; }
+.food-strip { display: grid; grid-template-columns: auto 1fr; gap: 6px 28px; align-items: center; margin-top: 22px;
+  padding: 18px 26px; background: var(--parchment); color: var(--ink); border-radius: 12px; }
+.food-strip h3 { font-size: 1.6rem; white-space: nowrap; }
+.food-strip p { font-size: 1.05rem; }
+@media (max-width: 900px) {
+  .cards-c article, .cards-c .feature { grid-column: span 6; }
+  .food-strip { grid-template-columns: 1fr; }
+}
+
+/* ---------- shared: category dots and legend ---------- */
+.dot { display: inline-block; width: 0.7em; height: 0.7em; border-radius: 50%; background: var(--c); flex: none; }
+.legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 26px; margin-bottom: 28px;
+  font: 500 1rem/1.4 var(--ui); letter-spacing: 0.06em; }
+.legend span { display: inline-flex; align-items: center; gap: 8px; }
+.c-magic { --c: var(--magic); } .c-bb { --c: var(--bloodbowl); } .c-table { --c: var(--tabletop); } .c-shared { --c: var(--shared); }
+
+/* ---------- Programme 1: day cards with time pills ---------- */
+.prog-1 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+.prog-1 .day { border: 1px solid rgba(227, 162, 60, 0.55); border-radius: 14px; padding: 26px 26px 18px; background: rgba(0, 0, 0, 0.18); }
+.prog-1 h3 { font-size: 2.1rem; text-align: center; }
+.prog-1 .date { text-align: center; font: 500 0.95rem/1.6 var(--ui); letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent);
+  padding-bottom: 16px; margin-bottom: 6px; border-bottom: 1px solid var(--line); }
+.prog-1 li { display: grid; grid-template-columns: 7.2em 1fr; gap: 14px; align-items: start; padding: 11px 0; border-bottom: 1px solid var(--line); }
+.prog-1 li:last-child { border-bottom: 0; }
+.pill { display: inline-block; text-align: center; border-radius: 999px; padding: 1px 10px; white-space: nowrap;
+  font: 700 0.92rem/1.7 var(--ui); letter-spacing: 0.03em; background: var(--c); color: var(--ink); }
+.pill.none { background: transparent; color: var(--muted); border: 1px dashed var(--line); }
+.prog-1 strong { display: block; line-height: 1.35; }
+.prog-1 small { display: block; color: var(--muted); font-size: 0.95rem; line-height: 1.4; }
+
+/* ---------- Programme 2: timetable, tracks by days ---------- */
+.prog-2 { width: 100%; border-collapse: separate; border-spacing: 0; border: 1px solid rgba(227, 162, 60, 0.55); border-radius: 14px; overflow: hidden; }
+.prog-2 th, .prog-2 td { padding: 16px 18px; vertical-align: top; text-align: left; border-bottom: 1px solid var(--line); border-left: 1px solid var(--line); }
+.prog-2 tr > :first-child { border-left: 0; }
+.prog-2 tbody tr:last-child > * { border-bottom: 0; }
+.prog-2 thead th { background: rgba(0, 0, 0, 0.3); font: 500 1.7rem/1.1 var(--display); }
+.prog-2 thead small { display: block; font: 500 0.85rem/1.8 var(--ui); letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+.prog-2 tbody th { width: 11em; font: 700 1rem/1.5 var(--ui); letter-spacing: 0.08em; text-transform: uppercase; border-left: 5px solid var(--c) !important; }
+.prog-2 .slot + .slot { margin-top: 12px; }
+.prog-2 .slot b { display: block; font: 700 0.92rem/1.5 var(--ui); letter-spacing: 0.04em; color: var(--c); }
+.prog-2 .slot span { display: block; line-height: 1.35; }
+.prog-2 .slot small { color: var(--muted); font-size: 0.95rem; }
+.prog-2 .empty { color: var(--muted); }
+@media (max-width: 760px) {
+  .prog-2, .prog-2 tbody, .prog-2 tr, .prog-2 th, .prog-2 td { display: block; }
+  .prog-2 thead { display: none; }
+  .prog-2 td { border-left: 0; }
+  .prog-2 td::before { content: attr(data-day); display: block; font: 500 0.85rem/1.8 var(--ui); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+  .prog-2 tbody th { width: auto; background: rgba(0, 0, 0, 0.3); }
+  .prog-2 td.empty { display: none; }
+}
+
+/* ---------- Programme 3: timeline ---------- */
+.prog-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 36px; }
+.prog-3 h3 { font-size: 2.1rem; }
+.prog-3 .date { font: 500 0.95rem/1.6 var(--ui); letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 18px; }
+.prog-3 ul { border-left: 2px solid rgba(227, 162, 60, 0.55); margin-left: 7px; }
+.prog-3 li { position: relative; padding: 0 0 22px 26px; }
+.prog-3 li::before { content: ''; position: absolute; left: -8px; top: 0.35em; width: 14px; height: 14px; border-radius: 50%;
+  background: var(--c); box-shadow: 0 0 0 4px var(--bg); }
+.option:nth-of-type(even) .prog-3 li::before { box-shadow: 0 0 0 4px var(--panel); }
+.prog-3 time { display: block; font: 800 1.55rem/1.1 var(--display); color: var(--c); }
+.prog-3 strong { display: block; line-height: 1.35; margin-top: 2px; }
+.prog-3 small { display: block; color: var(--muted); font-size: 0.95rem; line-height: 1.4; }
+
+/* ---------- Prices 1: ticket cards ---------- */
+.price-1 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; align-items: stretch; }
+.price-1 article { display: flex; flex-direction: column; border: 1px solid rgba(227, 162, 60, 0.55); border-radius: 14px; padding: 28px 26px; text-align: center; background: rgba(0, 0, 0, 0.18); }
+.price-1 .best { background: var(--parchment); color: var(--ink); border-color: var(--parchment); position: relative; }
+.price-1 .best .tag { position: absolute; top: 0; left: 50%; transform: translate(-50%, -50%); white-space: nowrap; }
+.price-1 h3 { font-size: 1.9rem; }
+.price-1 .sub { font: 500 0.95rem/1.6 var(--ui); letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.8; }
+.price-1 .amount { font: 800 4rem/1 var(--display); margin: 14px 0 2px; color: var(--accent); }
+.price-1 .best .amount { color: var(--wine); }
+.price-1 .amount small { font: 700 1.1rem/1 var(--ui); margin-left: 4px; }
+.price-1 ul { margin-top: 16px; padding-top: 14px; border-top: 1px solid currentColor; border-color: rgba(128, 110, 80, 0.45); text-align: left; flex: 1; }
+.price-1 ul li { padding: 3px 0 3px 1.3em; position: relative; line-height: 1.4; }
+.price-1 ul li::before { content: '✦'; position: absolute; left: 0; color: var(--accent); font-size: 0.8em; top: 0.45em; }
+.price-1 .best ul li::before { color: var(--wine); }
+.addons-title { text-align: center; font: 500 1.9rem/1.1 var(--display); margin: 44px 0 6px; }
+.addons-note { text-align: center; color: var(--muted); margin-bottom: 20px; }
+.addons { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.addons li { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; align-items: center; border-left: 5px solid var(--c);
+  background: rgba(0, 0, 0, 0.25); padding: 14px 16px; border-radius: 0 10px 10px 0; }
+.addons strong { line-height: 1.3; }
+.addons small { grid-column: 1; color: var(--muted); font-size: 0.95rem; line-height: 1.3; }
+.addons b { grid-row: 1 / span 2; grid-column: 2; font: 800 1.7rem/1 var(--display); color: var(--accent); white-space: nowrap; }
+.fineprint { text-align: center; color: var(--muted); margin-top: 22px; }
+
+/* ---------- Prices 2: two panels with price pills ---------- */
+.price-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; }
+.price-2 section { border: 1px solid rgba(227, 162, 60, 0.55); border-radius: 14px; padding: 26px 28px 20px; background: rgba(0, 0, 0, 0.18); }
+.price-2 h3 { font-size: 2.1rem; text-align: center; padding-bottom: 14px; margin-bottom: 4px; border-bottom: 1px solid var(--line); }
+.price-2 li { display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: center; padding: 13px 0; border-bottom: 1px solid var(--line); }
+.price-2 strong { display: block; line-height: 1.3; }
+.price-2 small { display: block; color: var(--muted); font-size: 0.95rem; line-height: 1.35; }
+.price-2 .pill { --c: var(--accent); font-size: 1.05rem; padding: 3px 16px; }
+.price-2 .notes { padding-top: 14px; color: var(--muted); font-size: 1rem; line-height: 1.5; }
+.price-2 .notes b { color: var(--accent); }
+</style>
+</head>
+<body>
+
+<div class="intro">
+  <h1>Designmuligheder</h1>
+  <p>Kort · Program · Priser — lokal skitse, ikke en del af den offentlige side</p>
+</div>
+
+<!-- ======================= CARDS ======================= -->
+
+<section class="option">
+  <p class="label"><b>Cards A – Notice board</b> No icons. Equal structure: tag, title, text, and a fact strip at the bottom that lines up across cards.</p>
+  <h2 class="heading">Hvad kan du spille?</h2>
+  <div class="cards-a">
+    <article><span><span class="tag">Kortspil</span></span><h3>Magic: The Gathering</h3>
+      <p>Commander Draft fredag aften, stor draft lørdag og børnedraft søndag. Hele weekenden er der løse spil og en Magic-biks med billige kort fra lokale samlere.</p>
+      <div class="facts">Fre 19:00 · Lør 12:00 · Søn 09:30</div></article>
+    <article><span><span class="tag">Turnering</span></span><h3>Blood Bowl Sevens Cup</h3>
+      <p>Syv-mands Blood Bowl efter BB2025- og NAF-reglerne. Point for både touchdowns og CAS, og trænerne kårer selv det bedst malede hold.</p>
+      <div class="facts">Lør 09:00 – Søn 14:30 · Højst 20 trænere</div></article>
+    <article><span><span class="tag">Figurspil</span></span><h3>Figurspil</h3>
+      <p>Necromunda og Trench Crusade. Vi arbejder på flere systemer.</p>
+      <div class="facts">Necromunda lør 10:00</div></article>
+    <article><span><span class="tag">Rollespil</span></span><h3>Rollespil</h3>
+      <p>Vi planlægger blandt andet D&amp;D og Pirate Borg.</p>
+      <div class="facts">Mere info følger</div></article>
+    <article><span><span class="tag">Brætspil</span></span><h3>Brætspilscafé</h3>
+      <p>Hjørnet ved baren bliver til brætspilscafé med sofaer og masser af spil. Tag gerne dit eget yndlingsspil med.</p>
+      <div class="facts">Lør fra 16:00</div></article>
+    <article><span><span class="tag">Fællesskab</span></span><h3>Mad &amp; drikke</h3>
+      <p>Hjemmelavet aftensmad, morgenboller, frokost søndag og snacks er med i partoutbilletten.</p>
+      <div class="facts">Baren er åben hele weekenden</div></article>
+  </div>
+</section>
+
+<section class="option">
+  <p class="label"><b>Cards B – Tavern menu</b> A list instead of cards. A wax-seal monogram replaces the icons; times sit in their own column on the right.</p>
+  <h2 class="heading">Hvad kan du spille?</h2>
+  <ul class="cards-b">
+    <li><span class="seal">M</span><div><h3>Magic: The Gathering</h3><p>Commander Draft fredag aften, stor draft lørdag og børnedraft søndag. Hele weekenden er der løse spil og en Magic-biks med billige kort fra lokale samlere, lommer og lande.</p></div>
+      <div class="when"><span>Fre 19:00 Commander Draft</span><span>Lør 12:00 Draft</span><span>Søn 09:30 Børnedraft</span></div></li>
+    <li><span class="seal">B</span><div><h3>Blood Bowl – Woolbully Sevens Cup</h3><p>Syv-mands Blood Bowl efter BB2025- og NAF-reglerne. Pointsystemet belønner både touchdowns og CAS, og trænerne stemmer selv om prisen til det bedst malede hold.</p></div>
+      <div class="when"><span>Lør 09:00 Tre runder</span><span>Søn Finale og bronzekamp</span><span>Højst 20 trænere</span></div></li>
+    <li><span class="seal">F</span><div><h3>Figurspil</h3><p>Necromunda og Trench Crusade. Vi arbejder på flere systemer.</p></div>
+      <div class="when"><span>Lør 10:00 Necromunda</span></div></li>
+    <li><span class="seal">R</span><div><h3>Rollespil</h3><p>Vi planlægger blandt andet D&amp;D og Pirate Borg.</p></div>
+      <div class="when"><span>Mere info følger</span></div></li>
+    <li><span class="seal">C</span><div><h3>Brætspilscafé</h3><p>Hjørnet ved baren bliver til brætspilscafé med sofaer og masser af spil. Tag gerne dit eget yndlingsspil med.</p></div>
+      <div class="when"><span>Lør fra 16:00</span></div></li>
+    <li><span class="seal">K</span><div><h3>Mad &amp; drikke</h3><p>Hjemmelavet aftensmad fredag og lørdag, morgenboller, frokost søndag og snacks er med i partoutbilletten.</p></div>
+      <div class="when"><span>Baren er åben hele weekenden</span></div></li>
+  </ul>
+</section>
+
+<section class="option" id="cards-c">
+  <p class="label"><b>Cards C, revised</b> The red labels now say when it happens, so they never repeat the title. Food and drink is no longer a "game": it sits in a strip below the grid.</p>
+  <h2 class="heading">Hvad kan du spille?</h2>
+  <div class="cards-c">
+    <article class="feature"><span class="tag">Hele weekenden</span><h3>Magic: The Gathering</h3>
+      <p>Tre drafts i løbet af weekenden, løse spil hele tiden og en Magic-biks med billige kort fra lokale samlere, lommer og lande.</p>
+      <ul class="events">
+        <li><b>Fre 19:00–00:00</b><span>Commander Draft – Commander Legends: Battle for Baldur's Gate</span></li>
+        <li><b>Lør 12:00–18:00</b><span>Draft – Nauctis: The Sunken Realm</span></li>
+        <li><b>Søn 09:30–14:30</b><span>Børnedraft med voksne til at hjælpe</span></li>
+      </ul></article>
+    <article class="feature"><span class="tag">Lørdag og søndag</span><h3>Blood Bowl Sevens Cup</h3>
+      <p>Syv-mands Blood Bowl efter BB2025- og NAF-reglerne. Point for både touchdowns og CAS, og trænerne kårer selv det bedst malede hold. Højst 20 trænere.</p>
+      <ul class="events">
+        <li><b>Lør 09:00</b><span>Tre indledende runder</span></li>
+        <li><b>Søndag</b><span>Finale og bronzekamp for de fire bedste</span></li>
+        <li><b>Søn 14:30</b><span>Præmieuddeling</span></li>
+      </ul></article>
+    <article class="small"><span class="tag">Lørdag fra 10:00</span><h3>Figurspil</h3><p>Necromunda og Trench Crusade. Vi arbejder på flere systemer.</p></article>
+    <article class="small"><span class="tag">Mere info følger</span><h3>Rollespil</h3><p>Vi planlægger blandt andet D&amp;D og Pirate Borg.</p></article>
+    <article class="small"><span class="tag">Lørdag fra 16:00</span><h3>Brætspilscafé</h3><p>Sofaer og masser af spil i hjørnet ved baren. Tag gerne dit eget yndlingsspil med.</p></article>
+  </div>
+  <div class="food-strip">
+    <h3>Mad &amp; drikke</h3>
+    <p>Hjemmelavet aftensmad fredag og lørdag, morgenboller, frokost søndag og snacks er med i partoutbilletten. Baren er åben hele weekenden.</p>
+  </div>
+</section>
+
+<!-- ======================= PROGRAMME ======================= -->
+
+<section class="option">
+  <p class="label"><b>Programme 1 – Day cards with time pills</b> Closest to the ballet school reference: framed cards, a legend, and coloured pills that show which game each slot belongs to.</p>
+  <h2 class="heading">Program</h2>
+  <div class="legend">
+    <span class="c-magic"><i class="dot"></i>Magic</span><span class="c-bb"><i class="dot"></i>Blood Bowl</span>
+    <span class="c-table"><i class="dot"></i>Figurspil og brætspil</span><span class="c-shared"><i class="dot"></i>Fælles</span>
+  </div>
+  <div class="prog-1">
+    <div class="day"><h3>Fredag</h3><p class="date">26. februar</p><ul>
+      <li class="c-shared"><span class="pill">17:00</span><div><strong>Dørene åbner</strong></div></li>
+      <li class="c-shared"><span class="pill none">Aften</span><div><strong>Aftensmad</strong></div></li>
+      <li class="c-magic"><span class="pill">19:00–00:00</span><div><strong>Commander Draft</strong><small>Commander Legends: Battle for Baldur's Gate · højst 16</small></div></li>
+    </ul></div>
+    <div class="day"><h3>Lørdag</h3><p class="date">27. februar</p><ul>
+      <li class="c-bb"><span class="pill">09:00</span><div><strong>Blood Bowl</strong><small>Tre indledende runder</small></div></li>
+      <li class="c-table"><span class="pill">10:00</span><div><strong>Necromunda</strong></div></li>
+      <li class="c-magic"><span class="pill">12:00–18:00</span><div><strong>Magic Draft</strong><small>Nauctis: The Sunken Realm · højst 32</small></div></li>
+      <li class="c-table"><span class="pill">16:00</span><div><strong>Brætspilscaféen åbner</strong></div></li>
+      <li class="c-shared"><span class="pill none">Aften</span><div><strong>Aftensmad</strong></div></li>
+    </ul></div>
+    <div class="day"><h3>Søndag</h3><p class="date">28. februar</p><ul>
+      <li class="c-magic"><span class="pill">09:30–14:30</span><div><strong>Børnedraft</strong><small>Med voksne til at hjælpe</small></div></li>
+      <li class="c-bb"><span class="pill none">Søndag</span><div><strong>Blood Bowl</strong><small>Finale og bronzekamp</small></div></li>
+      <li class="c-bb"><span class="pill">14:30</span><div><strong>Præmieuddeling</strong><small>Blood Bowl</small></div></li>
+      <li class="c-shared"><span class="pill">15:00–16:00</span><div><strong>Fælles oprydning</strong><small>Alle hænder er velkomne</small></div></li>
+    </ul></div>
+  </div>
+</section>
+
+<section class="option">
+  <p class="label"><b>Programme 2 – Timetable</b> The classic convention grid: one row per game, one column per day. Best overview of what runs in parallel; stacks per game on phones.</p>
+  <h2 class="heading">Program</h2>
+  <table class="prog-2">
+    <thead><tr><th></th><th>Fredag<small>26. februar</small></th><th>Lørdag<small>27. februar</small></th><th>Søndag<small>28. februar</small></th></tr></thead>
+    <tbody>
+      <tr class="c-magic"><th scope="row">Magic</th>
+        <td data-day="Fredag"><div class="slot"><b>19:00–00:00</b><span>Commander Draft</span><small>Commander Legends: Battle for Baldur's Gate · højst 16</small></div></td>
+        <td data-day="Lørdag"><div class="slot"><b>12:00–18:00</b><span>Draft</span><small>Nauctis: The Sunken Realm · højst 32</small></div></td>
+        <td data-day="Søndag"><div class="slot"><b>09:30–14:30</b><span>Børnedraft</span><small>Med voksne til at hjælpe</small></div></td></tr>
+      <tr class="c-bb"><th scope="row">Blood Bowl</th>
+        <td class="empty" data-day="Fredag">–</td>
+        <td data-day="Lørdag"><div class="slot"><b>09:00</b><span>Tre indledende runder</span></div></td>
+        <td data-day="Søndag"><div class="slot"><b>Søndag</b><span>Finale og bronzekamp</span></div><div class="slot"><b>14:30</b><span>Præmieuddeling</span></div></td></tr>
+      <tr class="c-table"><th scope="row">Figurspil og brætspil</th>
+        <td class="empty" data-day="Fredag">–</td>
+        <td data-day="Lørdag"><div class="slot"><b>10:00</b><span>Necromunda</span></div><div class="slot"><b>16:00</b><span>Brætspilscaféen åbner</span></div></td>
+        <td class="empty" data-day="Søndag">–</td></tr>
+      <tr class="c-shared"><th scope="row">Fælles</th>
+        <td data-day="Fredag"><div class="slot"><b>17:00</b><span>Dørene åbner</span></div><div class="slot"><b>Aften</b><span>Aftensmad</span></div></td>
+        <td data-day="Lørdag"><div class="slot"><b>Aften</b><span>Aftensmad</span></div></td>
+        <td data-day="Søndag"><div class="slot"><b>15:00–16:00</b><span>Fælles oprydning</span></div></td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="option">
+  <p class="label"><b>Programme 3 – Timeline</b> A line down each day with large times and coloured dots per game. Lighter than cards, reads well on phones.</p>
+  <h2 class="heading">Program</h2>
+  <div class="legend">
+    <span class="c-magic"><i class="dot"></i>Magic</span><span class="c-bb"><i class="dot"></i>Blood Bowl</span>
+    <span class="c-table"><i class="dot"></i>Figurspil og brætspil</span><span class="c-shared"><i class="dot"></i>Fælles</span>
+  </div>
+  <div class="prog-3">
+    <div><h3>Fredag</h3><p class="date">26. februar</p><ul>
+      <li class="c-shared"><time>17:00</time><strong>Dørene åbner</strong><small>Aftensmad i løbet af aftenen</small></li>
+      <li class="c-magic"><time>19:00–00:00</time><strong>Commander Draft</strong><small>Commander Legends: Battle for Baldur's Gate · højst 16</small></li>
+    </ul></div>
+    <div><h3>Lørdag</h3><p class="date">27. februar</p><ul>
+      <li class="c-bb"><time>09:00</time><strong>Blood Bowl</strong><small>Tre indledende runder</small></li>
+      <li class="c-table"><time>10:00</time><strong>Necromunda</strong></li>
+      <li class="c-magic"><time>12:00–18:00</time><strong>Magic Draft</strong><small>Nauctis: The Sunken Realm · højst 32</small></li>
+      <li class="c-table"><time>16:00</time><strong>Brætspilscaféen åbner</strong></li>
+      <li class="c-shared"><time>Aften</time><strong>Aftensmad</strong></li>
+    </ul></div>
+    <div><h3>Søndag</h3><p class="date">28. februar</p><ul>
+      <li class="c-magic"><time>09:30–14:30</time><strong>Børnedraft</strong><small>Med voksne til at hjælpe</small></li>
+      <li class="c-bb"><time>Søndag</time><strong>Blood Bowl</strong><small>Finale og bronzekamp</small></li>
+      <li class="c-bb"><time>14:30</time><strong>Præmieuddeling</strong><small>Blood Bowl</small></li>
+      <li class="c-shared"><time>15:00–16:00</time><strong>Fælles oprydning</strong><small>Alle hænder er velkomne</small></li>
+    </ul></div>
+  </div>
+</section>
+
+<!-- ======================= PRICES ======================= -->
+
+<section class="option">
+  <p class="label"><b>Prices 1 – Ticket cards</b> Three tickets side by side with large prices and what each includes; Partout is highlighted. Add-ons sit below as a compact row.</p>
+  <h2 class="heading">Priser</h2>
+  <div class="price-1">
+    <article><h3>Drop in</h3><p class="sub">1 dag</p><p class="amount">155<small>kr.</small></p>
+      <ul><li>Én valgfri dag: fredag, lørdag eller søndag</li></ul></article>
+    <article class="best"><span class="tag">Hele weekenden</span><h3>Partout</h3><p class="sub">3 dage</p><p class="amount">255<small>kr.</small></p>
+      <ul><li>Fredag til søndag</li><li>Aftensmad fredag og lørdag</li><li>Morgenboller lørdag og søndag</li><li>Frokost søndag og snacks</li></ul></article>
+    <article><h3>Børnebillet</h3><p class="sub">Til og med 14 år</p><p class="amount">55<small>kr.</small></p>
+      <ul><li>Hele weekenden</li><li>Magic-børnedraft søndag (tilkøb)</li></ul></article>
+  </div>
+  <h3 class="addons-title">Tilkøb</h3>
+  <p class="addons-note">Lægges oven i en adgangsbillet</p>
+  <ul class="addons">
+    <li class="c-magic"><strong>Commander Draft</strong><small>Fredag · højst 16</small><b>390 kr.</b></li>
+    <li class="c-magic"><strong>Magic Draft</strong><small>Lørdag · højst 32</small><b>155 kr.</b></li>
+    <li class="c-magic"><strong>Børnedraft</strong><small>Søndag · kræver børnebillet</small><b>155 kr.</b></li>
+    <li class="c-bb"><strong>Blood Bowl Sevens Cup</strong><small>Lørdag og søndag · højst 20</small><b>55 kr.</b></li>
+  </ul>
+  <p class="fineprint">Priserne er inkl. billetgebyr. Sidste tilmelding er 12. februar 2027.</p>
+</section>
+
+<section class="option">
+  <p class="label"><b>Prices 2 – Two framed panels</b> Same content as today, in the framed style of the ballet school reference: rounded panels, price pills, notes under a divider.</p>
+  <h2 class="heading">Priser</h2>
+  <div class="price-2">
+    <section><h3>Adgang</h3><ul>
+      <li><div><strong>Partout – 3 dage</strong><small>Hele weekenden inkl. mad</small></div><span class="pill">255 kr.</span></li>
+      <li><div><strong>Drop in – 1 dag</strong><small>Én valgfri dag</small></div><span class="pill">155 kr.</span></li>
+      <li><div><strong>Børnebillet</strong><small>Hele weekenden, til og med 14 år</small></div><span class="pill">55 kr.</span></li>
+    </ul><p class="notes"><b>Partout inkluderer</b> · aftensmad fredag og lørdag, morgenboller, frokost søndag og snacks.</p></section>
+    <section><h3>Tilkøb</h3><ul>
+      <li><div><strong>Commander Draft</strong><small>Fredag, højst 16 pladser</small></div><span class="pill">390 kr.</span></li>
+      <li><div><strong>Magic Draft</strong><small>Lørdag, højst 32 pladser</small></div><span class="pill">155 kr.</span></li>
+      <li><div><strong>Børnedraft</strong><small>Søndag</small></div><span class="pill">155 kr.</span></li>
+      <li><div><strong>Blood Bowl Sevens Cup</strong><small>Lørdag og søndag, højst 20 trænere</small></div><span class="pill">55 kr.</span></li>
+    </ul><p class="notes"><b>Tilkøb</b> · lægges oven i en adgangsbillet. Børnedraft kræver børnebillet.</p></section>
+  </div>
+  <p class="fineprint">Priserne er inkl. billetgebyr. Sidste tilmelding er 12. februar 2027.</p>
+</section>
+
+</body>
+</html>
