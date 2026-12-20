@@ -23,7 +23,9 @@ p { margin: 0; }
 
 .hero { overflow: hidden; display: flex; flex-direction: column;
   background: var(--sky); color: var(--hero-fg); }
-.scene { display: block; width: 100%; height: clamp(220px, 34vw, 500px); margin-top: -24px; }
+/* The scene is cropped from the top when it is wider than tall. On very wide windows the height
+   follows the width (26vw), so the tower roof and the moon stay inside the picture. */
+.scene { display: block; width: 100%; height: max(clamp(220px, 34vw, 500px), 26vw); margin-top: -24px; }
 .hero-text { position: relative; z-index: 1; width: 100%; padding: clamp(40px, 7vw, 88px) clamp(16px, 5vw, 64px) 0; }
 .kicker { font-family: var(--font-ui); letter-spacing: 0.12em; text-transform: uppercase; font-size: 0.9rem; }
 h1 { font-size: clamp(2.9rem, 9vw, 7rem); margin: 0.15em 0 0.2em; }
